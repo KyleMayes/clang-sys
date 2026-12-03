@@ -19,6 +19,8 @@ fn parse() {
             0,
         );
         assert!(!tu.is_null());
+        clang_disposeTranslationUnit(tu);
+        clang_disposeIndex(index);
     }
 }
 
